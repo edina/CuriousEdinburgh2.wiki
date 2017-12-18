@@ -11,15 +11,4 @@ If you are extending beyond four tours then you will need to also extend the OSM
 * mic_lightblue_pinother_02.png ![light blue pin](https://user-images.githubusercontent.com/925133/34111711-7391a562-e402-11e7-8f04-d263f8de5aca.png)
 * mic_lime_pinother_02.png ![lime pin](https://user-images.githubusercontent.com/925133/34111712-73aae950-e402-11e7-9156-d9933cd5afd0.png)
 
-For each new tour to be added to Curious Edinburgh the following need to be true:
 
-* Posts MUST be in the appropriate category for the tour. 
-* Posts MUST have a tour name and stop number defined in the field tour_stop
-* Posts MUST have a location (lat,long).
-* Posts MUST have a suitable map pin associated 
-* Category for the new tour must be set to live (Tick Tour Status box)
-* The posts (tour stops) must be published/live.
-* The tour page must be live.
-* The tour map page should be live.
-
-The final stage of new tour creation is addition to the (web version) menu, and inclusion on the tours pages. 
