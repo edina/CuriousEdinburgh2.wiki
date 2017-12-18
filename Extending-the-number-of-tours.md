@@ -1,6 +1,6 @@
 By default four map pins are installed via the OSM plugin. 
 
-If you are extending beyond four tours then you will need to also extend the OSM Plugin icon set. You can do this by adding new pin icons to the OSM Plugin folder within your WordPress installation (this should be done directly on the server). Pins we have used before (see issue #include:
+If you are extending beyond four tours then you will need to also extend the OSM Plugin icon set. You can do this by adding new pin icons to the OSM Plugin folder within your WordPress installation (this should be done directly on the server). Pins we have used before (see issue #82) include:
 
 * mic_orange_pinother_02.png ![orange pin](https://user-images.githubusercontent.com/925133/34111704-72d8148a-e402-11e7-90a9-df1fad192845.png)
 * mic_pink_pinother_02.png ![pink pin](https://user-images.githubusercontent.com/925133/34111705-72f40546-e402-11e7-93db-79cfc7faf063.png)
